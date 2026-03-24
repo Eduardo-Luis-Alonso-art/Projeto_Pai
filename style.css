@@ -1,0 +1,61 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+}
+
+/* A4 */
+.page {
+    width: 210mm;
+    height: 297mm;
+    padding: 10mm;
+}
+
+/* GRID 5x3 */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    gap: 5px;
+    height: 100%;
+}
+
+/* QUADRADO */
+.card {
+    border: 2px solid black;
+    display: flex;
+    flex-direction: column;
+}
+
+/* TOPO */
+.header {
+    border-bottom: 2px solid black;
+    text-align: start;
+    font-weight: bold;
+    padding: 5px;
+}
+
+/* PARTE DE BAIXO */
+.content {
+    display: flex;
+    flex: 1;
+}
+
+/* PESO (MENOR) */
+.peso {
+    width: 30%;
+    border-right: 2px solid black;
+    padding: 5px;
+}
+
+/* PRODUTO (MAIOR) */
+.produto {
+    width: 70%;
+    padding: 5px;
+}
