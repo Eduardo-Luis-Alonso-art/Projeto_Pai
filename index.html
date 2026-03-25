@@ -3,145 +3,422 @@
 
 <head>
     <meta charset="UTF-8">
-    <title>Ficha de Clientes</title>
+    <title>Pedido de Clientes</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="iconmonstr-task-list-square-lined.svg" type="image/x-icon">
 </head>
 
 <body>
+    <div class="print-button-container">
+        <button class="print-btn" onclick="imprimir()">🖨️ Imprimir</button>
+    </div>
 
-    <div class="page">
+    <div class="page" id="page">
 
         <div class="grid">
 
             <div class="card">
-                <div class="header">Nome: </div>
-
+                <div class="header">
+                    <span class="nome-label">Nome:</span>
+                    <input type="text" class="nome-input" placeholder="">
+                </div>
                 <div class="content">
-                    <div class="peso">Peso</div>
-                    <div class="produto">Nome Produto</div>
+                    <div class="peso-section">
+                        <span class="peso-label">Peso:</span>
+                        <div class="peso-inputs">
+                            <input type="text" class="peso-item" placeholder="">
+                            <input type="text" class="peso-item" placeholder="">
+                            <input type="text" class="peso-item" placeholder="">
+                            <input type="text" class="peso-item" placeholder="">
+                        </div>
+                    </div>
+                    <div class="produto-section">
+                        <span class="produto-label">Produto:</span>
+                        <div class="produto-inputs">
+                            <input type="text" class="produto-item" placeholder="">
+                            <input type="text" class="produto-item" placeholder="">
+                            <input type="text" class="produto-item" placeholder="">
+                            <input type="text" class="produto-item" placeholder="">
+                        </div>
+                    </div>
                 </div>
             </div>
 
             <div class="card">
-                <div class="header">Nome: </div>
-
-                <div class="content">
-                    <div class="peso">Peso</div>
-                    <div class="produto">Nome Produto</div>
+                <div class="header">
+                    <span class="nome-label">Nome:</span>
+                    <input type="text" class="nome-input" placeholder="">
                 </div>
-            </div>
-            <div class="card">
-                <div class="header">Nome: </div>
-
                 <div class="content">
-                    <div class="peso">Peso</div>
-                    <div class="produto">Nome Produto</div>
-                </div>
-            </div>
-            <div class="card">
-                <div class="header">Nome: </div>
-
-                <div class="content">
-                    <div class="peso">Peso</div>
-                    <div class="produto">Nome Produto</div>
-                </div>
-            </div>
-            <div class="card">
-                <div class="header">Nome: </div>
-
-                <div class="content">
-                    <div class="peso">Peso</div>
-                    <div class="produto">Nome Produto</div>
+                    <div class="peso-section">
+                        <span class="peso-label">Peso:</span>
+                        <div class="peso-inputs">
+                            <input type="text" class="peso-item" placeholder="">
+                            <input type="text" class="peso-item" placeholder="">
+                            <input type="text" class="peso-item" placeholder="">
+                            <input type="text" class="peso-item" placeholder="">
+                        </div>
+                    </div>
+                    <div class="produto-section">
+                        <span class="produto-label">Produto:</span>
+                        <div class="produto-inputs">
+                            <input type="text" class="produto-item" placeholder="">
+                            <input type="text" class="produto-item" placeholder="">
+                            <input type="text" class="produto-item" placeholder="">
+                            <input type="text" class="produto-item" placeholder="">
+                        </div>
+                    </div>
                 </div>
             </div>
 
             <div class="card">
-                <div class="header">Nome: </div>
-
+                <div class="header">
+                    <span class="nome-label">Nome:</span>
+                    <input type="text" class="nome-input" placeholder="">
+                </div>
                 <div class="content">
-                    <div class="peso">Peso</div>
-                    <div class="produto">Nome Produto</div>
+                    <div class="peso-section">
+                        <span class="peso-label">Peso:</span>
+                        <div class="peso-inputs">
+                            <input type="text" class="peso-item" placeholder="">
+                            <input type="text" class="peso-item" placeholder="">
+                            <input type="text" class="peso-item" placeholder="">
+                            <input type="text" class="peso-item" placeholder="">
+                        </div>
+                    </div>
+                    <div class="produto-section">
+                        <span class="produto-label">Produto:</span>
+                        <div class="produto-inputs">
+                            <input type="text" class="produto-item" placeholder="">
+                            <input type="text" class="produto-item" placeholder="">
+                            <input type="text" class="produto-item" placeholder="">
+                            <input type="text" class="produto-item" placeholder="">
+                        </div>
+                    </div>
                 </div>
             </div>
 
             <div class="card">
-                <div class="header">Nome: </div>
-
+                <div class="header">
+                    <span class="nome-label">Nome:</span>
+                    <input type="text" class="nome-input" placeholder="">
+                </div>
                 <div class="content">
-                    <div class="peso">Peso</div>
-                    <div class="produto">Nome Produto</div>
+                    <div class="peso-section">
+                        <span class="peso-label">Peso:</span>
+                        <div class="peso-inputs">
+                            <input type="text" class="peso-item" placeholder="">
+                            <input type="text" class="peso-item" placeholder="">
+                            <input type="text" class="peso-item" placeholder="">
+                            <input type="text" class="peso-item" placeholder="">
+                        </div>
+                    </div>
+                    <div class="produto-section">
+                        <span class="produto-label">Produto:</span>
+                        <div class="produto-inputs">
+                            <input type="text" class="produto-item" placeholder="">
+                            <input type="text" class="produto-item" placeholder="">
+                            <input type="text" class="produto-item" placeholder="">
+                            <input type="text" class="produto-item" placeholder="">
+                        </div>
+                    </div>
                 </div>
             </div>
 
             <div class="card">
-                <div class="header">Nome: </div>
-
+                <div class="header">
+                    <span class="nome-label">Nome:</span>
+                    <input type="text" class="nome-input" placeholder="">
+                </div>
                 <div class="content">
-                    <div class="peso">Peso</div>
-                    <div class="produto">Nome Produto</div>
+                    <div class="peso-section">
+                        <span class="peso-label">Peso:</span>
+                        <div class="peso-inputs">
+                            <input type="text" class="peso-item" placeholder="">
+                            <input type="text" class="peso-item" placeholder="">
+                            <input type="text" class="peso-item" placeholder="">
+                            <input type="text" class="peso-item" placeholder="">
+                        </div>
+                    </div>
+                    <div class="produto-section">
+                        <span class="produto-label">Produto:</span>
+                        <div class="produto-inputs">
+                            <input type="text" class="produto-item" placeholder="">
+                            <input type="text" class="produto-item" placeholder="">
+                            <input type="text" class="produto-item" placeholder="">
+                            <input type="text" class="produto-item" placeholder="">
+                        </div>
+                    </div>
                 </div>
             </div>
 
             <div class="card">
-                <div class="header">Nome: </div>
-
+                <div class="header">
+                    <span class="nome-label">Nome:</span>
+                    <input type="text" class="nome-input" placeholder="">
+                </div>
                 <div class="content">
-                    <div class="peso">Peso</div>
-                    <div class="produto">Nome Produto</div>
+                    <div class="peso-section">
+                        <span class="peso-label">Peso:</span>
+                        <div class="peso-inputs">
+                            <input type="text" class="peso-item" placeholder="">
+                            <input type="text" class="peso-item" placeholder="">
+                            <input type="text" class="peso-item" placeholder="">
+                            <input type="text" class="peso-item" placeholder="">
+                        </div>
+                    </div>
+                    <div class="produto-section">
+                        <span class="produto-label">Produto:</span>
+                        <div class="produto-inputs">
+                            <input type="text" class="produto-item" placeholder="">
+                            <input type="text" class="produto-item" placeholder="">
+                            <input type="text" class="produto-item" placeholder="">
+                            <input type="text" class="produto-item" placeholder="">
+                        </div>
+                    </div>
                 </div>
             </div>
 
             <div class="card">
-                <div class="header">Nome: </div>
-
+                <div class="header">
+                    <span class="nome-label">Nome:</span>
+                    <input type="text" class="nome-input" placeholder="">
+                </div>
                 <div class="content">
-                    <div class="peso">Peso</div>
-                    <div class="produto">Nome Produto</div>
+                    <div class="peso-section">
+                        <span class="peso-label">Peso:</span>
+                        <div class="peso-inputs">
+                            <input type="text" class="peso-item" placeholder="">
+                            <input type="text" class="peso-item" placeholder="">
+                            <input type="text" class="peso-item" placeholder="">
+                            <input type="text" class="peso-item" placeholder="">
+                        </div>
+                    </div>
+                    <div class="produto-section">
+                        <span class="produto-label">Produto:</span>
+                        <div class="produto-inputs">
+                            <input type="text" class="produto-item" placeholder="">
+                            <input type="text" class="produto-item" placeholder="">
+                            <input type="text" class="produto-item" placeholder="">
+                            <input type="text" class="produto-item" placeholder="">
+                        </div>
+                    </div>
                 </div>
             </div>
 
             <div class="card">
-                <div class="header">Nome: </div>
-
+                <div class="header">
+                    <span class="nome-label">Nome:</span>
+                    <input type="text" class="nome-input" placeholder="">
+                </div>
                 <div class="content">
-                    <div class="peso">Peso</div>
-                    <div class="produto">Nome Produto</div>
+                    <div class="peso-section">
+                        <span class="peso-label">Peso:</span>
+                        <div class="peso-inputs">
+                            <input type="text" class="peso-item" placeholder="">
+                            <input type="text" class="peso-item" placeholder="">
+                            <input type="text" class="peso-item" placeholder="">
+                            <input type="text" class="peso-item" placeholder="">
+                        </div>
+                    </div>
+                    <div class="produto-section">
+                        <span class="produto-label">Produto:</span>
+                        <div class="produto-inputs">
+                            <input type="text" class="produto-item" placeholder="">
+                            <input type="text" class="produto-item" placeholder="">
+                            <input type="text" class="produto-item" placeholder="">
+                            <input type="text" class="produto-item" placeholder="">
+                        </div>
+                    </div>
                 </div>
             </div>
 
             <div class="card">
-                <div class="header">Nome: </div>
-
+                <div class="header">
+                    <span class="nome-label">Nome:</span>
+                    <input type="text" class="nome-input" placeholder="">
+                </div>
                 <div class="content">
-                    <div class="peso">Peso</div>
-                    <div class="produto">Nome Produto</div>
+                    <div class="peso-section">
+                        <span class="peso-label">Peso:</span>
+                        <div class="peso-inputs">
+                            <input type="text" class="peso-item" placeholder="">
+                            <input type="text" class="peso-item" placeholder="">
+                            <input type="text" class="peso-item" placeholder="">
+                            <input type="text" class="peso-item" placeholder="">
+                        </div>
+                    </div>
+                    <div class="produto-section">
+                        <span class="produto-label">Produto:</span>
+                        <div class="produto-inputs">
+                            <input type="text" class="produto-item" placeholder="">
+                            <input type="text" class="produto-item" placeholder="">
+                            <input type="text" class="produto-item" placeholder="">
+                            <input type="text" class="produto-item" placeholder="">
+                        </div>
+                    </div>
                 </div>
             </div>
 
             <div class="card">
-                <div class="header">Nome: </div>
-
+                <div class="header">
+                    <span class="nome-label">Nome:</span>
+                    <input type="text" class="nome-input" placeholder="">
+                </div>
                 <div class="content">
-                    <div class="peso">Peso</div>
-                    <div class="produto">Nome Produto</div>
+                    <div class="peso-section">
+                        <span class="peso-label">Peso:</span>
+                        <div class="peso-inputs">
+                            <input type="text" class="peso-item" placeholder="">
+                            <input type="text" class="peso-item" placeholder="">
+                            <input type="text" class="peso-item" placeholder="">
+                            <input type="text" class="peso-item" placeholder="">
+                        </div>
+                    </div>
+                    <div class="produto-section">
+                        <span class="produto-label">Produto:</span>
+                        <div class="produto-inputs">
+                            <input type="text" class="produto-item" placeholder="">
+                            <input type="text" class="produto-item" placeholder="">
+                            <input type="text" class="produto-item" placeholder="">
+                            <input type="text" class="produto-item" placeholder="">
+                        </div>
+                    </div>
                 </div>
             </div>
 
             <div class="card">
-                <div class="header">Nome: </div>
-
+                <div class="header">
+                    <span class="nome-label">Nome:</span>
+                    <input type="text" class="nome-input" placeholder="">
+                </div>
                 <div class="content">
-                    <div class="peso">Peso</div>
-                    <div class="produto">Nome Produto</div>
+                    <div class="peso-section">
+                        <span class="peso-label">Peso:</span>
+                        <div class="peso-inputs">
+                            <input type="text" class="peso-item" placeholder="">
+                            <input type="text" class="peso-item" placeholder="">
+                            <input type="text" class="peso-item" placeholder="">
+                            <input type="text" class="peso-item" placeholder="">
+                        </div>
+                    </div>
+                    <div class="produto-section">
+                        <span class="produto-label">Produto:</span>
+                        <div class="produto-inputs">
+                            <input type="text" class="produto-item" placeholder="">
+                            <input type="text" class="produto-item" placeholder="">
+                            <input type="text" class="produto-item" placeholder="">
+                            <input type="text" class="produto-item" placeholder="">
+                        </div>
+                    </div>
                 </div>
             </div>
 
             <div class="card">
-                <div class="header">Nome: </div>
-
+                <div class="header">
+                    <span class="nome-label">Nome:</span>
+                    <input type="text" class="nome-input" placeholder="">
+                </div>
                 <div class="content">
-                    <div class="peso">Peso</div>
-                    <div class="produto">Nome Produto</div>
+                    <div class="peso-section">
+                        <span class="peso-label">Peso:</span>
+                        <div class="peso-inputs">
+                            <input type="text" class="peso-item" placeholder="">
+                            <input type="text" class="peso-item" placeholder="">
+                            <input type="text" class="peso-item" placeholder="">
+                            <input type="text" class="peso-item" placeholder="">
+                        </div>
+                    </div>
+                    <div class="produto-section">
+                        <span class="produto-label">Produto:</span>
+                        <div class="produto-inputs">
+                            <input type="text" class="produto-item" placeholder="">
+                            <input type="text" class="produto-item" placeholder="">
+                            <input type="text" class="produto-item" placeholder="">
+                            <input type="text" class="produto-item" placeholder="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="header">
+                    <span class="nome-label">Nome:</span>
+                    <input type="text" class="nome-input" placeholder="">
+                </div>
+                <div class="content">
+                    <div class="peso-section">
+                        <span class="peso-label">Peso:</span>
+                        <div class="peso-inputs">
+                            <input type="text" class="peso-item" placeholder="">
+                            <input type="text" class="peso-item" placeholder="">
+                            <input type="text" class="peso-item" placeholder="">
+                            <input type="text" class="peso-item" placeholder="">
+                        </div>
+                    </div>
+                    <div class="produto-section">
+                        <span class="produto-label">Produto:</span>
+                        <div class="produto-inputs">
+                            <input type="text" class="produto-item" placeholder="">
+                            <input type="text" class="produto-item" placeholder="">
+                            <input type="text" class="produto-item" placeholder="">
+                            <input type="text" class="produto-item" placeholder="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="header">
+                    <span class="nome-label">Nome:</span>
+                    <input type="text" class="nome-input" placeholder="">
+                </div>
+                <div class="content">
+                    <div class="peso-section">
+                        <span class="peso-label">Peso:</span>
+                        <div class="peso-inputs">
+                            <input type="text" class="peso-item" placeholder="">
+                            <input type="text" class="peso-item" placeholder="">
+                            <input type="text" class="peso-item" placeholder="">
+                            <input type="text" class="peso-item" placeholder="">
+                        </div>
+                    </div>
+                    <div class="produto-section">
+                        <span class="produto-label">Produto:</span>
+                        <div class="produto-inputs">
+                            <input type="text" class="produto-item" placeholder="">
+                            <input type="text" class="produto-item" placeholder="">
+                            <input type="text" class="produto-item" placeholder="">
+                            <input type="text" class="produto-item" placeholder="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="header">
+                    <span class="nome-label">Nome:</span>
+                    <input type="text" class="nome-input" placeholder="">
+                </div>
+                <div class="content">
+                    <div class="peso-section">
+                        <span class="peso-label">Peso:</span>
+                        <div class="peso-inputs">
+                            <input type="text" class="peso-item" placeholder="">
+                            <input type="text" class="peso-item" placeholder="">
+                            <input type="text" class="peso-item" placeholder="">
+                            <input type="text" class="peso-item" placeholder="">
+                        </div>
+                    </div>
+                    <div class="produto-section">
+                        <span class="produto-label">Produto:</span>
+                        <div class="produto-inputs">
+                            <input type="text" class="produto-item" placeholder="">
+                            <input type="text" class="produto-item" placeholder="">
+                            <input type="text" class="produto-item" placeholder="">
+                            <input type="text" class="produto-item" placeholder="">
+                        </div>
+                    </div>
                 </div>
             </div>
 
@@ -149,12 +426,11 @@
 
     </div>
 
+    <script>
+        function imprimir() {
+            window.print();
+        }
+    </script>
 </body>
-
-<script>
-    window.onload = () => {
-        window.print();
-    }
-</script>
 
 </html>
